@@ -3,6 +3,28 @@
   "releases": [
     {
       "series": "public",
+      "version": "0.5.3",
+      "order": 53,
+      "platform": "windows-x64",
+      "url": "https://github.com/Pomelene/Onion-MC-Launcher/releases/download/v0.5.3/Onion-v0.5.3.exe",
+      "size": 23757791,
+      "sha256": "aebcbfbdfaf8acde3f6ca5be4343949523cbc7844824210057b164cefc5b54b6",
+      "supports_updater": true,
+      "notes": "优化前端界面细节与交互动效，改进下载校验、日志解码与实例操作体验。"
+    },
+    {
+      "series": "thunion",
+      "version": "0.5.3-T",
+      "order": 53,
+      "platform": "windows-x64",
+      "url": "https://github.com/Pomelene/Onion-MC-Launcher/releases/download/v0.5.3-T/Onion-v0.5.3-T.exe",
+      "size": 23826544,
+      "sha256": "99f8b9cf6ec2c70c7da1c6c53010df233bff0804e633adec2b34099d8b03e7dd",
+      "supports_updater": true,
+      "notes": "优化前端界面细节与交互动效，改进下载校验、日志解码与实例操作体验。"
+    },
+    {
+      "series": "public",
       "version": "0.5.2",
       "order": 52,
       "platform": "windows-x64",
