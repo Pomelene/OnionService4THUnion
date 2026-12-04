@@ -8,6 +8,19 @@
       "description": "部员分享的整合包、模组下载指引与开源工具。",
       "tools": [
         {
+          "id": "tpuc-2026-12-263",
+          "title": "2026年12月TPUC比赛推荐整合包",
+          "description": "适用于 Minecraft 26.3，使用 Fabric Loader 0.20.1。",
+          "url": "https://raw.githubusercontent.com/Pomelene/OnionService4THUnion/main/26.3-Fabric-TPUC.mrpack",
+          "action": "download",
+          "filename": "26.3-Fabric-TPUC.mrpack",
+          "size": 1621508,
+          "sha256": "bad5e298545a3c7429eb5462e60826e2c3100d444961542cd6e0c13bd5809443",
+          "icon": "download",
+          "button_text": "下载整合包",
+          "badge": "26.3 / Fabric"
+        },
+        {
           "id": "thunion-basic-263",
           "title": "三周目快速上服基础包",
           "description": "由部员github提供。",
