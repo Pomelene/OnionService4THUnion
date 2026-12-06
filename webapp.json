@@ -10,12 +10,12 @@
         {
           "id": "tpuc-2026-12-263",
           "title": "2026年12月TPUC比赛推荐整合包",
-          "description": "适用于 Minecraft 26.3，使用 Fabric Loader 0.20.1。",
-          "url": "https://raw.githubusercontent.com/Pomelene/OnionService4THUnion/main/26.3-Fabric-TPUC.mrpack",
+          "description": "赛方更新版 v2.0，适用于 Minecraft 26.3 和 Fabric Loader 0.20.1。",
+          "url": "https://raw.githubusercontent.com/Pomelene/OnionService4THUnion/main/26.3-Fabric-TPUCv2.mrpack",
           "action": "download",
-          "filename": "26.3-Fabric-TPUC.mrpack",
-          "size": 1621508,
-          "sha256": "bad5e298545a3c7429eb5462e60826e2c3100d444961542cd6e0c13bd5809443",
+          "filename": "26.3-Fabric-TPUCv2.mrpack",
+          "size": 1680134,
+          "sha256": "66d2626f6e9d3a465d79afd8b008a61e6fd579b02261667f77a6ec7a0fe11c49",
           "icon": "download",
           "button_text": "下载整合包",
           "badge": "26.3 / Fabric"
