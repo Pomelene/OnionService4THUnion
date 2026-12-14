@@ -3,6 +3,28 @@
   "releases": [
     {
       "series": "public",
+      "version": "0.6.0",
+      "order": 60,
+      "platform": "windows-x64",
+      "url": "https://github.com/Pomelene/Onion-MC-Launcher/releases/download/v0.6.0/Onion-v0.6.0.exe",
+      "size": 23773299,
+      "sha256": "3713178b14a39a64efba61be3f90edc0eaacef89b75d79723ca2a5081f8e66a7",
+      "supports_updater": true,
+      "notes": "优化界面动效、实例列表与模组加载速度，改进断点续传和自动更新重启。"
+    },
+    {
+      "series": "thunion",
+      "version": "0.6.0-T",
+      "order": 60,
+      "platform": "windows-x64",
+      "url": "https://github.com/Pomelene/Onion-MC-Launcher/releases/download/v0.6.0-T/Onion-v0.6.0-T.exe",
+      "size": 23841569,
+      "sha256": "6a03d33cb4e8fb3f2d89d2ad35e82782919244c07e9ac8649e89a5977518d5b1",
+      "supports_updater": true,
+      "notes": "优化界面动效、实例列表与模组加载速度，改进断点续传和自动更新重启。"
+    },
+    {
+      "series": "public",
       "version": "0.5.3",
       "order": 53,
       "platform": "windows-x64",
